@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #09090b;
+  color: white;
+  font-family: Inter, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Selección de texto */
+
+::selection {
+  background: #2563eb;
+  color: white;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+/* Imágenes */
+
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Links */
+
+a {
+  text-decoration: none;
+}
+/* =======================================================
+   ELFSIGHT GOOGLE REVIEWS
+======================================================= */
+
+.elfsight-app-373751fc-6f19-42b4-b4fe-72208b7520ba {
+  width: 100%;
+}
+
+.elfsight-app-373751fc-6f19-42b4-b4fe-72208b7520ba iframe {
+  border-radius: 24px !important;
+}
+
+.elfsight-app-373751fc-6f19-42b4-b4fe-72208b7520ba * {
+  font-family: Inter, sans-serif !important;
+}
+
+/* =======================================================
+   SMOOTH SCROLL
+======================================================= */
+
+section {
+  scroll-margin-top: 120px;
+}
+
+/* =======================================================
+   BETTER BUTTONS
+======================================================= */
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* =======================================================
+   BETTER IMAGES
+======================================================= */
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* =======================================================
+   GLASS EFFECT
+======================================================= */
+
+.glass {
+  background: rgba(255,255,255,.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,.08);
+}
+
+/* =======================================================
+   HOVER TRANSITIONS
+======================================================= */
+
+a,
+button,
+img {
+  transition: all .35s ease;
+}
