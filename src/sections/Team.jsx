@@ -54,16 +54,23 @@ function Team() {
               delay={index * 0.08}
             >
               <div className="group overflow-hidden rounded-[30px] border border-white/10 bg-zinc-950 transition-all duration-500 hover:-translate-y-2 hover:border-blue-500/40 hover:shadow-2xl hover:shadow-blue-500/10">
+
                 <div className="relative aspect-[4/5] overflow-hidden bg-zinc-900">
+
                   <img
                     src={barber.image}
                     alt={`${barber.name} - Bruddas Barbershop`}
+                    width="800"
+                    height="1000"
+                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
                   />
 
                   <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80" />
 
                   <div className="absolute bottom-0 left-0 right-0 p-6">
+
                     <div className="mb-2 h-1 w-10 rounded-full bg-blue-500" />
 
                     <h3 className="text-2xl font-black text-white">
@@ -73,6 +80,7 @@ function Team() {
                     <p className="mt-1 text-sm font-medium uppercase tracking-[0.2em] text-blue-400">
                       {barber.role}
                     </p>
+
                   </div>
                 </div>
               </div>

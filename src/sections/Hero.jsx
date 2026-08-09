@@ -23,7 +23,6 @@ function Hero() {
           {/* LEFT */}
 
           <div>
-
             <span className="inline-flex rounded-full border border-blue-500/30 bg-blue-500/10 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.25em] text-blue-400 md:px-5 md:text-xs md:tracking-[0.35em]">
               Premium Barbershop • Ocoee, FL
             </span>
@@ -123,6 +122,10 @@ function Hero() {
               <img
                 src={heroImg}
                 alt="Bruddas Barbershop"
+                width="1200"
+                height="1600"
+                fetchPriority="high"
+                decoding="async"
                 className="absolute inset-0 h-full w-full object-cover transition duration-700 hover:scale-105"
               />
 
@@ -137,7 +140,6 @@ function Hero() {
                 <div className="flex gap-8 lg:gap-10">
 
                   <div>
-
                     <h3 className="text-2xl font-black lg:text-3xl">
                       {GOOGLE_RATING}★
                     </h3>
@@ -145,11 +147,9 @@ function Hero() {
                     <p className="text-xs text-zinc-400 lg:text-sm">
                       Google Rating
                     </p>
-
                   </div>
 
                   <div>
-
                     <h3 className="text-2xl font-black lg:text-3xl">
                       {GOOGLE_REVIEWS}
                     </h3>
@@ -157,7 +157,6 @@ function Hero() {
                     <p className="text-xs text-zinc-400 lg:text-sm">
                       Reviews
                     </p>
-
                   </div>
 
                 </div>
@@ -171,7 +170,6 @@ function Hero() {
             </div>
 
           </div>
-
         </div>
       </Container>
 
