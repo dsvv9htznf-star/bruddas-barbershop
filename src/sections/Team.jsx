@@ -36,6 +36,8 @@ function Team() {
       id="team"
       className="relative overflow-hidden bg-black py-36"
     >
+      {/* Background Glow */}
+
       <div className="pointer-events-none absolute left-1/2 top-1/2 h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-600/10 blur-[180px]" />
 
       <Container>
@@ -60,8 +62,6 @@ function Team() {
                   <img
                     src={barber.image}
                     alt={`${barber.name} - Bruddas Barbershop`}
-                    width="800"
-                    height="1000"
                     loading="lazy"
                     decoding="async"
                     className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
