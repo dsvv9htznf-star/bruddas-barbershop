@@ -15,7 +15,7 @@ function Hero() {
     >
       {/* Background Glow */}
 
-      <div className="absolute right-[-300px] top-1/2 h-[900px] w-[900px] -translate-y-1/2 rounded-full bg-blue-600/20 blur-[220px]" />
+      <div className="pointer-events-none absolute right-[-300px] top-1/2 h-[900px] w-[900px] -translate-y-1/2 rounded-full bg-blue-600/20 blur-[220px]" />
 
       <Container>
         <div className="relative z-10 grid min-h-screen items-center gap-14 py-28 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16 lg:py-36">
@@ -122,8 +122,6 @@ function Hero() {
               <img
                 src={heroImg}
                 alt="Bruddas Barbershop"
-                width="1200"
-                height="1600"
                 fetchPriority="high"
                 decoding="async"
                 className="absolute inset-0 h-full w-full object-cover transition duration-700 hover:scale-105"
@@ -170,6 +168,7 @@ function Hero() {
             </div>
 
           </div>
+
         </div>
       </Container>
 
