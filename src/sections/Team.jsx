@@ -2,19 +2,19 @@ import Container from "../ui/Container";
 import SectionTitle from "../ui/SectionTitle";
 import FadeIn from "../ui/FadeIn";
 
-import juan from "../assets/team/juan.jpg";
-import jesus from "../assets/team/jesus.jpg";
-import nick from "../assets/team/nick.jpg";
-import sergio from "../assets/team/sergio.jpg";
+import juan from "../assets/Team/juan.jpg";
+import jesus from "../assets/Team/jesus.jpg";
+import nick from "../assets/Team/nick.jpg";
+import sergio from "../assets/Team/sergio.jpg";
 
-const team = [
+const barbers = [
   {
     name: "Juan",
     role: "Barber",
     image: juan,
   },
   {
-    name: "Jesús",
+    name: "Jesus",
     role: "Barber",
     image: jesus,
   },
@@ -34,63 +34,51 @@ function Team() {
   return (
     <section
       id="team"
-      className="bg-black py-36"
+      className="relative overflow-hidden bg-black py-36"
     >
-      <Container>
+      <div className="pointer-events-none absolute left-1/2 top-1/2 h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-600/10 blur-[180px]" />
 
+      <Container>
         <FadeIn>
           <SectionTitle
             badge="OUR TEAM"
             title="Meet The Barbers"
-            description="Meet the professionals behind every premium cut at Bruddas."
+            description="Experienced barbers dedicated to precision, consistency and an exceptional grooming experience."
           />
         </FadeIn>
 
-        <div className="mt-20 grid gap-8 md:grid-cols-2 xl:grid-cols-4">
-
-          {team.map((barber, index) => (
+        <div className="relative z-10 mt-20 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {barbers.map((barber, index) => (
             <FadeIn
               key={barber.name}
-              delay={index * 0.1}
+              delay={index * 0.08}
             >
-
-              <div className="group overflow-hidden rounded-[28px] border border-white/10 bg-zinc-900 transition-all duration-500 hover:-translate-y-3 hover:border-blue-500/40">
-
-                {/* IMAGE */}
-
-                <div className="relative h-[420px] overflow-hidden">
-
+              <div className="group overflow-hidden rounded-[30px] border border-white/10 bg-zinc-950 transition-all duration-500 hover:-translate-y-2 hover:border-blue-500/40 hover:shadow-2xl hover:shadow-blue-500/10">
+                <div className="relative aspect-[4/5] overflow-hidden bg-zinc-900">
                   <img
                     src={barber.image}
-                    alt={barber.name}
-                    className="h-full w-full object-cover transition duration-700 group-hover:scale-110"
+                    alt={`${barber.name} - Bruddas Barbershop`}
+                    className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
                   />
 
-                  <div className="absolute inset-0 bg-gradient-to-t from-black via-black/10 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80" />
 
+                  <div className="absolute bottom-0 left-0 right-0 p-6">
+                    <div className="mb-2 h-1 w-10 rounded-full bg-blue-500" />
+
+                    <h3 className="text-2xl font-black text-white">
+                      {barber.name}
+                    </h3>
+
+                    <p className="mt-1 text-sm font-medium uppercase tracking-[0.2em] text-blue-400">
+                      {barber.role}
+                    </p>
+                  </div>
                 </div>
-
-                {/* INFO */}
-
-                <div className="p-7">
-
-                  <h3 className="text-2xl font-bold">
-                    {barber.name}
-                  </h3>
-
-                  <p className="mt-2 text-zinc-400">
-                    {barber.role}
-                  </p>
-
-                </div>
-
               </div>
-
             </FadeIn>
           ))}
-
         </div>
-
       </Container>
     </section>
   );
